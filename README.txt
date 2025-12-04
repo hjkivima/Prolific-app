@@ -11,4 +11,4 @@ INSTRUCTIONS:
   - run main.py
   - add the id you get to here
     pay_bonuses("{add_id_here_and_remove_the_brackets}", headers)
-  - uncomment this line and comment the set_up_bonuses lines and run main.py
+  - uncomment this line and comment the set_up_bonuses lines and run main.py using "python3 main.py" on the command line
